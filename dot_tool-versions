@@ -7,4 +7,3 @@ java temurin-27.0.1+100000004
 nodejs 26.15.1
 zig 0.17.1
 pnpm 12.31.0
-set zig 0.17.1
